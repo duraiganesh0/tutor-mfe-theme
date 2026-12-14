@@ -484,8 +484,8 @@ header.border-bottom {
 }
 
 #dashboard-container .container-mw-xl.container-fluid .row .course-list-column .course-card .pgn__card .pgn__card-wrapper-image-cap.horizontal img {
-    width: auto;
-    height: auto;
+    width: auto !important;
+    height: auto !important;
 }
 
 @import "./header";
