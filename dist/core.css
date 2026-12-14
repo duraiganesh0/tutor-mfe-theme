@@ -1357,6 +1357,12 @@ header.border-bottom nav #user-nav-dropdown .pgn__avatar {
 .pgn__alert-modal.hide-discussion-modal .bg-black {
   color: var(--pgn-color-text-base);
 }
+#dashboard-container .container-mw-xl.container-fluid .row .course-list-column .course-card .pgn__card .pgn__card-wrapper-image-cap.horizontal img {
+  width: auto;
+  height: auto;
+  width: 100%;
+  height: 145px;
+}
 #root {
   position: relative;
   z-index: 1;
@@ -2542,10 +2548,6 @@ footer.tutor-container .copyright-site {
     min-width: 275px;
     max-width: 275px;
   }
-}
-#dashboard-container .container-mw-xl.container-fluid .row .course-list-column .course-card .pgn__card .pgn__card-wrapper-image-cap.horizontal img {
-  width: 100%;
-  height: 145px;
 }
 #dashboard-container .container-mw-xl.container-fluid .row .course-list-column .course-card .pgn__card .pgn__card-body {
   display: flex;

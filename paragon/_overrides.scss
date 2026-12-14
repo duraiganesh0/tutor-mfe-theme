@@ -483,6 +483,11 @@ header.border-bottom {
     color: var(--pgn-color-text-base);
 }
 
+#dashboard-container .container-mw-xl.container-fluid .row .course-list-column .course-card .pgn__card .pgn__card-wrapper-image-cap.horizontal img {
+    width: auto;
+    height: auto;
+}
+
 @import "./header";
 @import "./footer";
 @import "./login";
